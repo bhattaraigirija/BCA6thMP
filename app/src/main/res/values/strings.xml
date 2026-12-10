@@ -14,5 +14,31 @@
         <item>Kanchanpur</item>
     </string-array>
 
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 
+    <!-- Navigation Strings -->
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_contact">Contact Us</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About App</string>
+    <string name="nav_communication">Communication &amp; Support</string>
+
+    <!-- Options Menu Strings -->
+    <string name="action_notifications">Notifications</string>
+    <string name="action_theme">Theme</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_about">About</string>
+
+    <!-- Header & Profile Strings -->
+    <string name="user_name">Girija Prasad</string>
+    <string name="user_email">girija.bca6th@example.com</string>
+    <string name="user_role">BCA 6th Semester</string>
+    <string name="student_id">BCA-2023-064</string>
+    <string name="student_phone">+977 9800000000</string>
+    <string name="student_department">Computer Applications</string>
+
+    <!-- Drawer Navigation Content Description -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
 </resources>
